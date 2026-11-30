@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy First Month Baby</title>
+<title>Happy First Month Baby ❤️</title>
 
 <style>
 * {
@@ -19,47 +19,41 @@ body {
     justify-content: center;
     align-items: center;
     font-family: Georgia, serif;
-    background: linear-gradient(to bottom, #ffe4ef, #ffd1e1, #fff0f5);
+    background: linear-gradient(135deg, #ffc5dc, #ffe6ef, #ffd1e6, #fff0f5);
 }
 
-/* Floating Flowers */
+/* Flower Garden */
 .flower {
     position: absolute;
-    font-size: 55px;
-    animation: sway 4s ease-in-out infinite;
     user-select: none;
+    pointer-events: none;
+    animation: sway var(--speed) ease-in-out infinite;
+    animation-delay: var(--delay);
+    z-index: 1;
 }
-
-.f1 { top: 5%; left: 8%; }
-.f2 { top: 15%; right: 12%; animation-delay: 1s; }
-.f3 { bottom: 15%; left: 10%; animation-delay: 2s; }
-.f4 { bottom: 8%; right: 8%; animation-delay: 1.5s; }
-.f5 { top: 45%; left: 3%; animation-delay: 2.5s; }
-.f6 { top: 40%; right: 3%; animation-delay: .5s; }
-.f7 { top: 75%; left: 35%; animation-delay: 1s; }
-.f8 { top: 8%; left: 45%; animation-delay: 2s; }
 
 @keyframes sway {
     0%, 100% {
-        transform: rotate(-15deg) translateY(0);
+        transform: translateY(0) rotate(-15deg) scale(1);
     }
     50% {
-        transform: rotate(15deg) translateY(-20px);
+        transform: translateY(-25px) rotate(15deg) scale(1.15);
     }
 }
 
 /* Main Card */
 .card {
-    z-index: 5;
     position: relative;
+    z-index: 10;
     width: 90%;
     max-width: 550px;
-    padding: 45px 30px;
+    padding: 40px 30px;
     text-align: center;
-    background: rgba(255,255,255,.78);
+    background: rgba(255,255,255,.82);
+    backdrop-filter: blur(8px);
     border: 3px solid white;
     border-radius: 35px;
-    box-shadow: 0 10px 40px rgba(210,90,140,.2);
+    box-shadow: 0 10px 50px rgba(210,90,140,.3);
     animation: appear 2s ease;
 }
 
@@ -82,40 +76,18 @@ p {
     animation: heartbeat 1.5s infinite;
 }
 
-.small-flower {
+.decoration {
     font-size: 35px;
     margin: 15px 0;
 }
 
-/* Blooming Flowers */
-.bloom {
-    position: absolute;
-    font-size: 45px;
-    animation: bloom 3s ease-in-out infinite;
-    z-index: 1;
-}
-
-.b1 { top: 25%; left: 20%; }
-.b2 { top: 70%; right: 20%; animation-delay: 1s; }
-.b3 { top: 80%; left: 70%; animation-delay: 2s; }
-.b4 { top: 20%; right: 35%; animation-delay: .5s; }
-
-@keyframes bloom {
-    0%, 100% {
-        transform: scale(.8) rotate(-10deg);
-    }
-    50% {
-        transform: scale(1.2) rotate(10deg);
-    }
-}
-
-/* Falling Petals */
+/* Falling Flowers */
 .petal {
     position: absolute;
     top: -50px;
-    animation: falling linear infinite;
     pointer-events: none;
-    z-index: 2;
+    z-index: 5;
+    animation: falling linear forwards;
 }
 
 @keyframes falling {
@@ -129,15 +101,23 @@ p {
     }
 }
 
-/* Bottom Garden */
-.garden {
+/* Flower Borders */
+.border {
     position: absolute;
-    bottom: -15px;
     width: 100%;
+    font-size: 35px;
     text-align: center;
-    font-size: 50px;
     white-space: nowrap;
     z-index: 3;
+    pointer-events: none;
+}
+
+.top-border {
+    top: 0;
+}
+
+.bottom-border {
+    bottom: 0;
 }
 
 @keyframes heartbeat {
@@ -153,47 +133,36 @@ p {
 @keyframes appear {
     from {
         opacity: 0;
-        transform: translateY(40px);
+        transform: translateY(40px) scale(.9);
     }
     to {
         opacity: 1;
-        transform: translateY(0);
+        transform: translateY(0) scale(1);
     }
 }
 
-/* Mobile */
-@media (max-width: 500px) {
+@media(max-width:500px) {
     h1 { font-size: 30px; }
     p { font-size: 16px; }
-    .card { padding: 35px 20px; }
-    .flower { font-size: 35px; }
-    .bloom { font-size: 30px; }
+    .card { padding: 30px 20px; }
 }
 </style>
 </head>
 
 <body>
 
-<!-- Floating Flowers -->
-<div class="flower f1">🌸</div>
-<div class="flower f2">🌷</div>
-<div class="flower f3">🌺</div>
-<div class="flower f4">🌹</div>
-<div class="flower f5">🌼</div>
-<div class="flower f6">💐</div>
-<div class="flower f7">🌻</div>
-<div class="flower f8">🌸</div>
+<div class="border top-border">
+🌸🌷🌺🌼🌻🌹💐🌸🌷🌺🌼🌻🌹💐🌸🌷
+</div>
 
-<!-- Blooming Flowers -->
-<div class="bloom b1">🌷</div>
-<div class="bloom b2">🌸</div>
-<div class="bloom b3">🌺</div>
-<div class="bloom b4">🌼</div>
+<div class="border bottom-border">
+🌷🌺🌸🌻🌹💐🌼🌷🌺🌸🌻🌹💐🌼🌷
+</div>
 
 <!-- Anniversary Message -->
 <div class="card">
 
-    <div class="small-flower">💐🌸💗🌷</div>
+    <div class="decoration">💐🌸🌷🌺🌼</div>
 
     <h1>Happy First Month Baby!</h1>
 
@@ -215,44 +184,77 @@ p {
         I love you! ❤️
     </h2>
 
-    <div class="small-flower">🌷🌸🌹</div>
+    <div class="decoration">🌹🌻🌸🌷💗</div>
 
-</div>
-
-<!-- Flower Garden -->
-<div class="garden">
-    🌷🌸🌼🌺🌻🌹🌷🌸🌼🌺🌻🌹
 </div>
 
 <script>
+
+/* Generate MANY flowers around the screen */
+const flowerTypes = [
+    "🌸", "🌷", "🌺", "🌼",
+    "🌻", "🌹", "💐", "🪷",
+    "💮", "🌿", "🌱", "🌾"
+];
+
+for (let i = 0; i < 90; i++) {
+
+    const flower = document.createElement("div");
+    flower.className = "flower";
+
+    flower.innerHTML =
+        flowerTypes[Math.floor(Math.random() * flowerTypes.length)];
+
+    flower.style.left = Math.random() * 100 + "vw";
+    flower.style.top = Math.random() * 100 + "vh";
+
+    flower.style.fontSize =
+        (20 + Math.random() * 35) + "px";
+
+    flower.style.setProperty(
+        "--speed",
+        (3 + Math.random() * 5) + "s"
+    );
+
+    flower.style.setProperty(
+        "--delay",
+        (Math.random() * 5) + "s"
+    );
+
+    document.body.appendChild(flower);
+}
+
+/* Falling flower petals */
 function createPetal() {
 
     const petal = document.createElement("div");
     petal.className = "petal";
 
-    const flowers = [
+    const petals = [
         "🌸", "🌷", "🌺", "🌼",
         "💮", "🌹", "💕", "🌻"
     ];
 
     petal.innerHTML =
-        flowers[Math.floor(Math.random() * flowers.length)];
+        petals[Math.floor(Math.random() * petals.length)];
 
     petal.style.left = Math.random() * 100 + "vw";
+
     petal.style.fontSize =
-        (15 + Math.random() * 30) + "px";
+        (15 + Math.random() * 25) + "px";
 
     petal.style.animationDuration =
-        (5 + Math.random() * 8) + "s";
+        (5 + Math.random() * 7) + "s";
 
     document.body.appendChild(petal);
 
     setTimeout(() => {
         petal.remove();
-    }, 13000);
+    }, 12000);
 }
 
-setInterval(createPetal, 250);
+setInterval(createPetal, 180);
+
 </script>
 
 </body>
