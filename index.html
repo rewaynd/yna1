@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Happy First Month Baby ❤️</title>
 
 <style>
@@ -14,157 +15,255 @@
 
 body {
     min-height: 100vh;
-    overflow: hidden;
+    min-height: 100dvh;
+    background: linear-gradient(
+        135deg,
+        #ffe0eb,
+        #fff0f5,
+        #ffd6e5
+    );
+    font-family: Georgia, serif;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: Georgia, serif;
-    background: linear-gradient(135deg, #ffc5dc, #ffe6ef, #ffd1e6);
+    overflow-x: hidden;
+    padding: 25px 15px;
 }
 
-/* FULL FLOWER BACKGROUND */
+/* Background flowers */
+
 #flowerGarden {
     position: fixed;
     inset: 0;
     overflow: hidden;
-    z-index: 1;
     pointer-events: none;
+    z-index: 1;
 }
 
 .flower {
     position: absolute;
-    animation: flowerMove var(--speed) ease-in-out infinite;
+    animation: sway var(--speed) ease-in-out infinite;
     animation-delay: var(--delay);
-    transform-origin: center;
-    opacity: var(--opacity);
-    filter: drop-shadow(0 3px 5px rgba(180, 70, 120, .15));
+    opacity: 0.8;
 }
 
-@keyframes flowerMove {
+@keyframes sway {
     0%, 100% {
-        transform: rotate(-12deg) scale(1);
+        transform: rotate(-10deg) translateY(0);
     }
+
     50% {
-        transform: rotate(12deg) scale(1.12);
+        transform: rotate(10deg) translateY(-12px);
     }
 }
 
-/* MAIN CARD */
+/* Main card */
+
 .card {
     position: relative;
     z-index: 5;
-    width: 90%;
-    max-width: 550px;
-    padding: 40px 30px;
+    width: 100%;
+    max-width: 430px;
+    padding: 35px 24px;
     text-align: center;
-    background: rgba(255, 255, 255, .86);
-    backdrop-filter: blur(5px);
-    border: 3px solid white;
-    border-radius: 35px;
-    box-shadow: 0 10px 50px rgba(210, 90, 140, .3);
-    animation: appear 2s ease;
+
+    background: rgba(255,255,255,0.88);
+    backdrop-filter: blur(8px);
+
+    border: 2px solid white;
+    border-radius: 28px;
+
+    box-shadow:
+        0 10px 40px rgba(210,90,140,0.18);
+
+    animation: appear 1.5s ease;
+}
+
+.top-decoration {
+    font-size: 30px;
+    margin-bottom: 15px;
 }
 
 h1 {
     color: #d94f83;
-    font-size: 38px;
-    margin-bottom: 25px;
+    font-size: 30px;
+    line-height: 1.3;
+    margin-bottom: 22px;
     animation: glow 2s infinite alternate;
 }
 
 p {
     color: #a64d72;
-    font-size: 18px;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.divider {
+    color: #e78baa;
+    font-size: 23px;
+    margin: 22px 0;
+}
+
+.letter {
+    text-align: left;
+    color: #a64d72;
+    font-size: 16px;
     line-height: 1.9;
 }
 
 .heart {
-    font-size: 45px;
-    margin-top: 20px;
+    font-size: 42px;
+    margin-top: 22px;
     animation: heartbeat 1.5s infinite;
 }
 
-.decoration {
-    font-size: 35px;
-    margin: 15px 0;
+.signature {
+    color: #d94f83;
+    font-size: 23px;
+    margin-top: 12px;
+    font-style: italic;
+}
+
+.bottom-decoration {
+    font-size: 27px;
+    margin-top: 22px;
 }
 
 @keyframes heartbeat {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.3); }
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
 }
 
 @keyframes glow {
-    from { text-shadow: 0 0 5px #ffb6d0; }
-    to { text-shadow: 0 0 20px #ff70a6; }
+    from {
+        text-shadow: 0 0 5px #ffb6d0;
+    }
+
+    to {
+        text-shadow: 0 0 15px #ff70a6;
+    }
 }
 
 @keyframes appear {
     from {
         opacity: 0;
-        transform: translateY(40px);
+        transform: translateY(25px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
 
-@media(max-width: 500px) {
-    h1 { font-size: 30px; }
-    p { font-size: 16px; }
-    .card { padding: 30px 20px; }
+/* Smaller phones */
+
+@media(max-width: 380px) {
+    .card {
+        padding: 28px 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    p, .letter {
+        font-size: 14px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<!-- Flower background -->
 <div id="flowerGarden"></div>
 
-<!-- Anniversary Message -->
 <div class="card">
 
-    <div class="decoration">💐🌸🌷🌺🌼</div>
+    <div class="top-decoration">
+        🌷 🌸 💗 🌸 🌷
+    </div>
 
     <h1>Happy First Month Baby!</h1>
 
     <p>
-        One month with you, and I'm already making so many memories that I never want to forget.
+        One month with you, and I'm already making
+        so many memories that I never want to forget.
+    </p>
+
+    <div class="divider">
+        ✿ ───── ♡ ───── ✿
+    </div>
+
+    <div class="letter">
+
+        Hi babyyy!!
+
+        <br><br>
+
+        Happy first month to us! I honestly don't
+        know where to start, but I just want you to
+        know how thankful I am to have you in my life.
+
+        <br><br>
+
+        These past weeks have been really special
+        to me. Even the simplest conversations and
+        little moments with you mean so much.
+        You make my days better in ways you probably
+        don't even realize.
+
         <br><br>
 
         I'm really thankful that I have you.
-        I hope we get to make more memories, laughs,
-        and spend more time together.
+        I hope we get to make more memories, share
+        more laughs, and spend more time together.
+        I know we won't always have perfect days,
+        but I hope we continue understanding each
+        other, supporting each other, and choosing
+        to stay through the good and bad days.
+
         <br><br>
 
-        I wavv youuu so muchh!
-    </p>
+        I still have so many things I want to
+        experience with you, and I look forward
+        to every little moment we get to share.
+
+        <br><br>
+
+        Thank you for being you.
+        I wavv youuu so muchh!!
+
+    </div>
 
     <div class="heart">❤️</div>
 
-    <h2 style="color:#d94f83; margin-top:15px;">
+    <div class="signature">
         I love you! ❤️
-    </h2>
+    </div>
 
-    <div class="decoration">🌹🌻🌸🌷💗</div>
+    <div class="bottom-decoration">
+        🌸 🌷 💐 🌷 🌸
+    </div>
 
 </div>
 
 <script>
 
-/* CREATE A DENSE FLOWER GARDEN */
+/* Create a clean, minimal flower background */
+
 const garden = document.getElementById("flowerGarden");
 
 const flowers = [
-    "🌸", "🌷", "🌺", "🌼",
-    "🌻", "🌹", "💐", "🪷",
-    "💮", "🌿", "🌱", "🌾",
-    "🌸", "🌺", "🌷"
+    "🌸", "🌷", "🌺", "🌼", "🌹", "💮"
 ];
 
-for (let i = 0; i < 220; i++) {
+for (let i = 0; i < 24; i++) {
 
     const flower = document.createElement("div");
 
@@ -177,21 +276,16 @@ for (let i = 0; i < 220; i++) {
     flower.style.top = Math.random() * 100 + "%";
 
     flower.style.fontSize =
-        (20 + Math.random() * 38) + "px";
+        (18 + Math.random() * 18) + "px";
 
     flower.style.setProperty(
         "--speed",
-        (3 + Math.random() * 6) + "s"
+        (4 + Math.random() * 5) + "s"
     );
 
     flower.style.setProperty(
         "--delay",
-        (Math.random() * 5) + "s"
-    );
-
-    flower.style.setProperty(
-        "--opacity",
-        (0.65 + Math.random() * 0.35)
+        Math.random() * 5 + "s"
     );
 
     garden.appendChild(flower);
